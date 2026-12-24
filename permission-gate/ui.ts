@@ -200,5 +200,5 @@ export async function showReviewPrompt(
 		}
 
 		return { render, invalidate: () => { cachedLines = undefined; }, handleInput };
-	});
+	}, { blocked: { kind: "permission", message: `Dangerous command (${labels})` } });
 }

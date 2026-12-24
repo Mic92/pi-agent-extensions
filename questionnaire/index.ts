@@ -552,6 +552,7 @@ export default function questionnaire(pi: ExtensionAPI) {
             handleInput,
           };
         },
+        { blocked: { kind: "question", message: questions[0].prompt } },
       );
 
       if (result.cancelled) {
